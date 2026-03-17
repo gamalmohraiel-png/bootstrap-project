@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>pizza</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{font-family:Arial}
+
+/* NAVBAR */
+.navbar{background:#e6e6e6}
+.navbar-brand{font-weight:bold;font-size:22px}
+.navbar-brand span{color:#f5b400}
+.btn-warning{background:#f5b400;border:none;color:#000}
+.btn-warning:hover{background:#dca300}
+
+/* SLIDER */
+.carousel-item{height:85vh;position:relative}
+.carousel-item img{width:100%;height:100%;object-fit:cover}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.slider-text{
+ position:absolute;
+ bottom:20%;
+ left:50%;
+ transform:translateX(-50%);
+ color:#fff;
+ text-align:center;
+}
+
+/* SECTIONS */
+.section-divider{height:40px;background:#f8f9fa}
+
+/* ABOUT */
+.about img{border-radius:10px}
+
+/* CARDS */
+.card{transition:.3s}
+.card:hover{transform:translateY(-10px)}
+.card img{height:230px;object-fit:cover}
+
+/* SOCIAL */
+.social{
+ position:fixed;
+ right:15px;
+ top:35%;
+ z-index:10;
+}
+.social a{
+ display:block;
+ background:#f5b400;
+ color:#000;
+ padding:10px;
+ margin:6px 0;
+ text-align:center;
+ border-radius:4px;
+}
+.social a:hover{background:#000;color:#f5b400}
+@media(max-width:768px){
+ .social{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<a class="navbar-brand" href="#">PIZZA</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Menu</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#">Burgers</a></li>
+<li><a class="dropdown-item" href="#">Pizza</a></li>
+<li><a class="dropdown-item" href="#">Drinks</a></li>
+</ul>
+</li>
+
+<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+</ul>
+
+<div class="d-flex">
+<input class="form-control me-2" placeholder="Search">
+<button class="btn btn-warning me-2">Search</button>
+<button class="btn btn-outline-warning">Login</button>
+</div>
+</div>
+</div>
+</nav>
+
+<style>
+    .carousel-item { height: 85vh; position: relative; }
+    .carousel-item img { width: 100%; height: 100%; object-fit: cover; }
+    .carousel-overlay { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.4); }
+    
+    /* المربع الشفاف للنصوص كما في الفيديو */
+    .carousel-caption-custom {
+        position: absolute;
+        bottom: 10%;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(0, 0, 0, 0.7);
+        padding: 25px;
+        border: 1px solid rgba(255,255,255,0.2);
+        color: white;
+        text-align: center;
+        width: 70%;
+        border-radius: 5px;
+        z-index: 10;
+    }
+</style>
+
+<div id="pizzaCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/p6.jpg" alt="Pizza 1">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-caption-custom">
+                <h2 class="fw-bold">PIZZA</h2>
+                <p>That pizza was absolutely amazing! We couldn't get enough.</p>
+                <button class="btn btn-outline-light px-4">Call Us</button>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/p12.jpg" alt="Pizza 2">
+            <div class="carousel-overlay"></div>
+            <div class="carousel-caption-custom">
+                <h2 class="fw-bold">ITALIAN STYLE</h2>
+                <p>Fresh ingredients and wood-fired oven for the best crust.</p>
+                <button class="btn btn-outline-light px-4">Call Us</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- WELCOME -->
+<section class="py-5 text-white" style="background:linear-gradient(gray,#999);">
+<div class="container">
+<h1 class="text-warning fw-bold">Welcome</h1>
+<p class="lead">
+Welcome to Urban Bite – gourmet fast food crafted with passion and premium ingredients.
+</p>
+<a href="#" class="btn btn-warning">Learn More</a>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+
+
+<!-- TITLE -->
+<section class="py-5 bg-secondary text-center text-white">
+<h2 class="fst-italic fw-bold">The Most Famous Dishes In Our Restaurant</h2>
+</section>
+
+<div class="accordion">
+  <!-- Fried Chicken -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#food1">
+        Fried Chicken
+      </button>
+    </h2>
+    <div id="food1" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        Crispy chicken with special herbs and spices served hot and fresh.
+      </div>
+    </div>
+  </div>
+
+  <!-- Pizza -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#food2">
+        Pizza
+      </button>
+    </h2>
+    <div id="food2" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        Delicious pizza with a crispy base and fresh toppings.
+      </div>
+    </div>
+  </div>
+
+  <!-- Burger -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#food3">
+        Burger
+      </button>
+    </h2>
+    <div id="food3" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        Juicy burger with premium beef, fresh lettuce, and cheese.
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Translation to English -->
+<section class="py-5" style="background:#d9d9d9;">
+  <div class="container text-center">
+    <h3 class="fw-bold mb-4">Translation to English</h3>
+    <div class="mx-auto" style="max-width:700px;">
+      <textarea class="form-control text-center" rows="8" placeholder="Type your text here..."></textarea>
+    </div>
+  </div>
+</section>
+
+<div style="height:40px;"></div> <!-- مسافة بين القسمين -->
+
+<!-- Translation to French -->
+<section class="py-5" style="background:#d9d9d9;">
+  <div class="container text-center">
+    <h3 class="fw-bold mb-4">Translation to French</h3>
+    <div class="mx-auto" style="max-width:700px;">
+      <textarea class="form-control text-center" rows="8" placeholder="Type your text here..."></textarea>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Popular Dishes Cards 8 (3-3-2) same size -->
+<section class="py-5">
+  <div class="container">
+
+    <!-- Row 1: 3 Cards -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p6.jpg" class="card-img-top" alt="Dish 1">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">SALAD</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p7.jpg" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">ITALIAN PIZZA</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p12.jpg" class="card-img-top" alt="Dish 3">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">CHICKEN PIZZA</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: 3 Cards -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p8.jpg" class="card-img-top" alt="Dish 4">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">PEPRONI PIZZA</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p9.jpg" class="card-img-top" alt="Dish 5">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">BURGER</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p10f.jpg" class="card-img-top" alt="Dish 6">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">DESERTS</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 3: 2 Cards same size as others -->
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/p11.jpg" class="card-img-top" alt="Dish 7">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">SALADS</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="images/pizza2.jpg" class="card-img-top" alt="Dish 8">
+          <div class="card-body">
+            <h5 class="fst-italic text-muted">AMERICAN PIZZA</h5>
+            <a href="#" class="btn btn-warning float-end">SHOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Thanks For Section -->
+<section class="py-5" style="background:#f5f5f5;">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Thanks For</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Person 1 -->
+      <div class="col-md-4">
+        <div class="d-flex align-items-center p-4 shadow rounded thanks-card" 
+             style="position:relative; height:180px; min-height:180px; cursor:pointer;">
+          <!-- Background with overlay -->
+          <div style="position:absolute; inset:0; 
+                      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                                 url('images/32.jpg');
+                      background-size: cover; 
+                      background-position: center; 
+                      border-radius: 0.375rem; z-index:0;"></div>
+
+          <!-- Content -->
+          <img src="images/32.jpg" 
+               class="rounded-circle me-3" 
+               style="width:100px; height:100px; object-fit:cover; border:3px solid #fff; z-index:1;">
+          <div style="z-index:1; color:white;">
+            <h5 class="mb-1">John Doe</h5>
+            <p class="mb-0">For outstanding contribution</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Person 2 -->
+      <div class="col-md-4">
+        <div class="d-flex align-items-center p-4 shadow rounded thanks-card" 
+             style="position:relative; height:180px; min-height:180px; cursor:pointer;">
+          <div style="position:absolute; inset:0; 
+                      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                                  url('images/44.jpg');
+                      background-size: cover; 
+                      background-position: center; 
+                      border-radius: 0.375rem; z-index:0;"></div>
+
+          <img src="images/44.jpg" 
+               class="rounded-circle me-3" 
+               style="width:100px; height:100px; object-fit:cover; border:3px solid #fff; z-index:1;">
+          <div style="z-index:1; color:white;">
+            <h5 class="mb-1">Jane Smith</h5>
+            <p class="mb-0">For creative ideas</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Person 3 -->
+      <div class="col-md-4">
+        <div class="d-flex align-items-center p-4 shadow rounded thanks-card" 
+             style="position:relative; height:180px; min-height:180px; cursor:pointer;">
+          <div style="position:absolute; inset:0; 
+                      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                                  url('images/65.jpg');
+                      background-size: cover; 
+                      background-position: center; 
+                      border-radius: 0.375rem; z-index:0;"></div>
+
+          <img src="images/65.jpg" 
+               class="rounded-circle me-3" 
+               style="width:100px; height:100px; object-fit:cover; border:3px solid #fff; z-index:1;">
+          <div style="z-index:1; color:white;">
+            <h5 class="mb-1">Emily Rose</h5>
+            <p class="mb-0">For great support</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* Hover effect for cards */
+.thanks-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.thanks-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+</style>
+
+
+
+<div class="card mb-5 border-0 shadow-lg" style="border-radius: 15px; overflow: hidden; display: flex; flex-direction: row;">
+    <div class="card-body p-5" style="flex: 1;">
+        <h2 style="color: #ffc107; font-style: italic; font-weight: bold; font-size: 32px; margin-bottom: 10px;">Podcast Title</h2>
+        <p class="text-muted fw-bold mb-4" style="font-size: 14px;">Mon.May 25th 2020</p>
+        <p class="card-text text-secondary" style="line-height: 1.8; text-align: justify; font-size: 17px;">
+            In Our Kitchen, Passion Doesn't Stop At Taste Alone; It Extends To Include Innovation And Renewal In Every Detail Of Our Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of Distinctive Taste, From Seasonal Dishes Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For You To Enjoy A Unique And Unforgettable Experience.
+        </p>
+        <div class="d-flex mt-4">
+            <button class="btn btn-warning text-white fw-bold me-2 px-4 py-2"><i class="fas fa-microphone me-2"></i> Podcast</button>
+            <button class="btn btn-warning text-white fw-bold me-2 px-4 py-2" style="background-color: #ffc107;"><i class="fas fa-clock me-2"></i> 43 mins</button>
+            <button class="btn btn-warning text-white fw-bold px-4 py-2"><i class="fas fa-play me-2"></i> Play Episode</button>
+        </div>
+    </div>
+    <div style="width: 40%; background-image: url('images/p12.jpg'); background-size: cover; background-position: center;">
+    </div>
+</div>
+
+<div class="card mb-5 border-0 shadow-lg" style="border-radius: 15px; overflow: hidden; display: flex; flex-direction: row;">
+    <div class="card-body p-5" style="flex: 1;">
+        <h2 style="color: #ffc107; font-style: italic; font-weight: bold; font-size: 32px; margin-bottom: 10px;">Podcast Title</h2>
+        <p class="text-muted fw-bold mb-4" style="font-size: 14px;">Mon.May 25th 2020</p>
+        <p class="card-text text-secondary" style="line-height: 1.8; text-align: justify; font-size: 17px;">
+            Follow Our News Section To Stay Up-To-Date On The Latest Updates, Whether It's New Recipes, Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To Share Our Passion For Food And Provide You With An Exceptional Experience With Every Visit And Every Dish.
+        </p>
+        <div class="d-flex mt-4">
+            <button class="btn btn-warning text-white fw-bold me-2 px-4 py-2"><i class="fas fa-microphone me-2"></i> Podcast</button>
+            <button class="btn btn-warning text-white fw-bold me-2 px-4 py-2"><i class="fas fa-clock me-2"></i> 43 mins</button>
+            <button class="btn btn-warning text-white fw-bold px-4 py-2"><i class="fas fa-play me-2"></i> Play Episode</button>
+        </div>
+    </div>
+    <div style="width: 40%; background-image: url('images/pizza2.jpg'); background-size: cover; background-position: center; height: 250px;">
+</div>
+
+</div>
+
+
+
+
+
+<style>
+    .zoom-card {
+        transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+        border: 1px solid #ddd !important;
+        text-align: center;
+    }
+    /* التكبير عند تمرير الماوس أو الضغط */
+    .zoom-card:hover, .zoom-card:active {
+        transform: scale(1.15); /* نسبة التكبير */
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2) !important;
+        z-index: 5;
+    }
+    .zoom-card h6 {
+        font-style: italic;
+        color: #6c757d;
+        font-weight: bold;
+    }
+    .zoom-card img {
+        width: 60px;
+        height: 60px;
+        margin: 20px 0;
+    }
+    .zoom-card a {
+        text-decoration: underline;
+        color: #0d6efd;
+        font-weight: 500;
+    }
+</style>
+
+<div class="container my-5 py-5">
+    <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-3">
+            <div class="card zoom-card p-4 shadow-sm">
+                <h6>Subscribe Now</h6>
+                <img src="images/wh.png" alt="WhatsApp">
+                <a href="#">Go To Link</a>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card zoom-card p-4 shadow-sm">
+                <h6>Subscribe Now</h6>
+              <img src="images/insta.png" alt="">     <a href="#">Go To Link</a>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card zoom-card p-4 shadow-sm">
+                <h6>Subscribe Now</h6>
+                <img src="images/link.png" alt="LinkedIn">
+                <a href="#">Go To Link</a>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+
+<footer class="py-5" style="background-color: #6c757d; color: white;">
+    <div class="container text-center">
+        <div class="row mb-4">
+            <div class="col-md-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" style="width: 80px; border-radius: 50%; background: white; padding: 5px;" class="mb-3">
+                <h5 class="italic fw-bold">Good Company</h5>
+                <p class="small mb-0">Tel: 000-000-000</p>
+                <p class="small mb-0">Address: EGYPT</p>
+                <p class="small">Fax: 000-000-000</p>
+            </div>
+            <div class="col-md-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" style="width: 80px; border-radius: 50%; background: white; padding: 5px;" class="mb-3">
+                <h5 class="italic fw-bold">Important Links</h5>
+                <p class="small mb-0">Visit Us</p>
+                <p class="small mb-0">Take A Look</p>
+                <p class="small">Your Health Is More Important</p>
+            </div>
+            <div class="col-md-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" style="width: 80px; border-radius: 50%; background: white; padding: 5px;" class="mb-3">
+                <h5 class="italic fw-bold">Vision</h5>
+                <p class="small mb-0">Services For All</p>
+                <p class="small mb-0">Provide Best Services</p>
+                <p class="small">You Will Be Better Than Before</p>
+            </div>
+        </div>
+        <hr class="bg-white">
+        <p class="text-warning fw-bold mt-4">© 2026 FoodExpress. All Rights Reserved. Designed By Eng/ Mohraeil Gamal</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
